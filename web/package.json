@@ -1,0 +1,33 @@
+{
+  "name": "scenescope-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@banegasn/m3-loading-indicator": "^0.1.6",
+    "@fontsource-variable/roboto-flex": "^5.3.0",
+    "@fontsource/roboto-mono": "^5.3.0",
+    "@gsap/react": "^2.1.2",
+    "@mdui/icons": "^1.0.4",
+    "@tanstack/react-virtual": "^3.14.21",
+    "gsap": "^3.15.0",
+    "mdui": "^2.1.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.0.15"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.4",
+    "vitest": "^5.0.5"
+  }
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" class="mdui-theme-dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <title>SceneScope</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b6e99'/%3E%3Crect x='14' y='18' width='13' height='28' rx='3' fill='%23fff'/%3E%3Crect x='31' y='18' width='19' height='12' rx='3' fill='%23ffd75e'/%3E%3Crect x='31' y='34' width='19' height='12' rx='3' fill='%23fff' opacity='.7'/%3E%3C/svg%3E" />
+    <style>html{background:#111416}html.boot-light{background:#f6f9fc}#boot{color:#aab4be;letter-spacing:.02em;place-items:center;font:500 15px system-ui,sans-serif;display:grid;position:fixed;inset:0}html.boot-light #boot{color:#4a5560}</style>
+    <script>
+      // Pick the saved theme before the first paint, so there is no flash.
+      try {
+        var t = JSON.parse(localStorage.getItem('ss.theme') || '"dark"');
+        var dark = t === 'dark' || (t === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.className = 'mdui-theme-' + t + (dark ? '' : ' boot-light');
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-lqAXMZlB.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C43IBA2M.css">
+  </head>
+  <body>
+    <div id="boot">Starting SceneScope…</div>
+    <div id="root"></div>
+  </body>
+</html>

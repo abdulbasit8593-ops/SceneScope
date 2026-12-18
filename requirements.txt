@@ -1,0 +1,30 @@
+# SceneScope - Python packages (setup.bat / setup.sh install these).
+# PyTorch and ONNX Runtime are NOT listed here on purpose: setup picks the build that matches your
+# NVIDIA driver (CUDA 13, CUDA 12 or CPU) and installs it first, so nothing here may replace it.
+
+# cut detection
+transnetv2-pytorch>=1.0.5
+scenedetect>=0.7.2
+opencv-python>=4.9
+ffmpeg-python>=0.2          # used by OmniShotCut (bundled in vendor/, MIT licence)
+packaging>=23
+
+# speech: NVIDIA Parakeet (ONNX) + MMS forced aligner
+onnx-asr[hub]>=0.12
+transformers>=4.56         # 4.56 added SAM 2 (cut-out)
+huggingface-hub>=0.30
+num2words>=0.5.13
+
+# frames, sheets, numbers
+numpy>=1.26
+pillow>=10.0
+
+# character cut-out: BiRefNet / ToonOut (edges), SAM 2.1 (clicks) and Grounding DINO (words) run through transformers;
+# the BiRefNet network code needs these three
+timm>=1.0
+kornia>=0.7
+einops>=0.7
+
+# the app
+fastapi>=0.115
+uvicorn>=0.30

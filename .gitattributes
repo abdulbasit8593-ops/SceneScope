@@ -1,0 +1,4 @@
+scenescope/static/** linguist-generated=true
+web/package-lock.json linguist-generated=true
+*.sh text eol=lf
+*.bat text eol=crlf
